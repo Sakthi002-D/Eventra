@@ -6,10 +6,10 @@ import {
   FaMusic,
 } from "react-icons/fa";
 
-import wedding from "../assets/services/Wedding.jpeg";
-import conference from "../assets/services/Conference.jpeg";
-import birthday from "../assets/services/Birthday.jpeg";
-import concert from "../assets/services/Concert.jpeg";
+import wedding from "../assets/Services/Wedding.jpeg";
+import conference from "../assets/Services/Conference.jpeg";
+import birthday from "../assets/Services/Birthday.jpeg";
+import concert from "../assets/Services/Concert.jpeg";
 
 
 function Services() {
