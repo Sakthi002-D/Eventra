@@ -1,0 +1,26 @@
+.hero {
+    background: linear-gradient(135deg, #6a0dad, #8e2de2);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #10b981;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}

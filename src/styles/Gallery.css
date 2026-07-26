@@ -1,0 +1,63 @@
+.gallery{
+    padding:50px 8%;
+    text-align:center;
+    background:white;
+}
+
+.gallery h2{
+    font-size:42px;
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.gallery h2 span{
+    color: #10b981;
+}
+.gallery p{
+    color:#64748b;
+    margin-bottom:60px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px.1fr));
+    gap:25px;
+}
+
+.gallery-card{
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.gallery-card:hover img{
+   transform: scale(1.08);
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: .4s;
+}
+
+.gallery-card:hover i.overlay{
+   opacity: 1;
+}
+
+.overlay h3{
+    color: white;
+    font-size: 28px;
+}

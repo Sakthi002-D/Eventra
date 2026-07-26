@@ -1,0 +1,82 @@
+.testimonials{
+    padding:40px 8%;
+    background:#f8fafc;
+    text-align:center;
+}
+
+.testimonials h2{
+    font-size:42px;
+    margin-bottom:15px;
+    color:#0f172a;
+}
+
+.testimonials h2 span{
+    color: #10b981;
+}
+
+.testimonials p{
+    color: #6478b6;
+    margin-bottom: 50px;
+}
+
+.testimonial-subtitle{
+    color:#666;
+    margin-bottom:50px;
+}
+
+.testimonial-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.testimonial-card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+    text-align: left;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+}
+
+.testimonial-card h4{
+    color:#10b981;
+}
+
+.stars{
+    color: #ffbf24;
+    margin-bottom: 15px;
+}
+
+.client{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.avatar{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #10b981;
+    color: white;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.client h4{
+    color: #0f172a;
+}
+
+.client span{
+    color: #64748b;
+    font-size: 14px;
+}
